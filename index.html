@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Pink Website</title>
+        <style>
+            body {background-color: pink;
+            text-align:center ;}
+            h1 {color:deeppink;
+            font-size 40px;}
+            p {color: purple;
+                font-size: 25px}
+         button {
+            background-color:deeppink;
+            color:white;
+            padding:12px 25px;
+            border:none;
+            cursor:pointer;
+         }
+        </style>
+    </head>
+    <body>
+        <h1>Welcome to My Website</h1>
+        <h2>My Love Counter ❤️</h2>
+        <h3>My Secret Message 💌</h3>
+        <p id="message">Hello! Welcome to my website ❤️</p>
+        <p id="count">0 ❤️</p>
+        <p id="secret" style="display: none;">You are special! </p>
+        <button onclick="changeText()">Click Me</button>
+        <button onclick="changeColor()">Change Color 🌈</button>
+        <button onclick="addLove()">Send Love 💕</button>
+        <button onclick="resetLove()">Reset 💔</button>
+        <button onclick="showHide()">Click Me 💕</button>
+<script>
+    function showMessage() {
+        alert("Surprise! Have a wonderful day! ❤️")
+    }
+    function changeText() {
+        document.getElementById("message").innerHTML
+        =
+        "You are amazing!🌷"
+    }
+    function changeColor() {
+        const colors = ["pink","lightblue","lavender","lightgreen","peachpuff"];
+        const randomColor=
+        colors[Math.floor(Math.random() *
+    colors.length)];
+    document.body.style.backgroundColor =
+    randomColor;
+    }
+    let love = 0;
+    function addLove() {
+        love++;
+        document.getElementById("count").innerHTML =
+        love + " ❤️";
+    }
+    function resetLove() {
+        love = 0;
+        document.getElementById("count").textContent
+        = "0 ❤️";
+    }
+    function showHide() {
+        let message = 
+        document.getElementById("secret");
+        if (message.style.display === "none") {
+        message.style.display = "block";
+    } else {
+        message.style.display ="none";
+    }
+    }
+</script>
+    </body>
+</html>
