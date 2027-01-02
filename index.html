@@ -1,72 +1,49 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>My Pink Website</title>
-        <style>
-            body {background-color: pink;
-            text-align:center ;}
-            h1 {color:deeppink;
-            font-size 40px;}
-            p {color: purple;
-                font-size: 25px}
-         button {
-            background-color:deeppink;
-            color:white;
-            padding:12px 25px;
-            border:none;
-            cursor:pointer;
-         }
-        </style>
+        <title>My Website</title>
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <h1>Welcome to My Website</h1>
-        <h2>My Love Counter ❤️</h2>
-        <h3>My Secret Message 💌</h3>
-        <p id="message">Hello! Welcome to my website ❤️</p>
-        <p id="count">0 ❤️</p>
-        <p id="secret" style="display: none;">You are special! </p>
-        <button onclick="changeText()">Click Me</button>
-        <button onclick="changeColor()">Change Color 🌈</button>
-        <button onclick="addLove()">Send Love 💕</button>
-        <button onclick="resetLove()">Reset 💔</button>
-        <button onclick="showHide()">Click Me 💕</button>
-<script>
-    function showMessage() {
-        alert("Surprise! Have a wonderful day! ❤️")
-    }
-    function changeText() {
-        document.getElementById("message").innerHTML
-        =
-        "You are amazing!🌷"
-    }
-    function changeColor() {
-        const colors = ["pink","lightblue","lavender","lightgreen","peachpuff"];
-        const randomColor=
-        colors[Math.floor(Math.random() *
-    colors.length)];
-    document.body.style.backgroundColor =
-    randomColor;
-    }
-    let love = 0;
-    function addLove() {
-        love++;
-        document.getElementById("count").innerHTML =
-        love + " ❤️";
-    }
-    function resetLove() {
-        love = 0;
-        document.getElementById("count").textContent
-        = "0 ❤️";
-    }
-    function showHide() {
-        let message = 
-        document.getElementById("secret");
-        if (message.style.display === "none") {
-        message.style.display = "block";
-    } else {
-        message.style.display ="none";
-    }
-    }
-</script>
-    </body>
+        <h1 id="home">Welcome to My Website!</h1>
+        <h2>My Personal Website</h2>
+        <div class="about-card" id="about">
+            <h3>About Me</h3>
+            <p>Hello! My name is Yuannie.</p>
+            <p>I am 19 years old.</p>
+            <p>I am learning Web Development.</p>
+        </div>
+        <h4>My Hobbies</h4>
+        <p>In my free time,I enjoy listening to music and learning new thing.<br>I love exploring technology and practicing web development.<br>
+        I also enjoy watching movies and spending time relaxing.</p>
+        <img src="images/myphoto.jpg.jpg"
+        alt="My Photo"
+        width="300">
+        <button onclick="alert('Thank you for visiting my website! 🌷')">Click Me</button>
+        <p id="message">Hello,Welcome To My Website!💖💌</p>
+        <script src="script.js"></script>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <script>
+            function showMessage() {
+                alert("Button is working!");
+                let text=
+                document.getElementById("message");
+                tent.innerHTML = "Thank you for visiting my website! 💕";
+                text.style.color = "purple";
+                text.style.display = "block";
+            }
+        </script>
+        <div class="contact-card" id="contact">
+            <h3>Contact Me📩</h3>
+            <img src="images/myphoto.jpg"
+                 alt="My Photo"
+                 class="contact-photo">
+                 <p>Feel free to contact me!</p>
+                 <p>Email: thinthiri147369@gmail.com</p>
+        </div>
+      </body>
 </html>
